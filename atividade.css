@@ -14,11 +14,11 @@ header{
 }
 main{
     background-color: rgb(181, 17, 17);
-    font-size: 25px;
     margin-top: 90px;
     width: 1270px;
-    height: 850px;
+    height: 950px;
     margin-left: 310px;
+    border-radius: 15px;
 }
 .imagem{
     width: 310px ;
@@ -27,11 +27,24 @@ main{
 } 
 .icone{
     width: 310px ;
-    height: 130px;
+    height: 360px;
+    margin-top: 30px;
+    margin-left: 450px;
+    border-radius: 15px;
 }
 .rl{
     background-color: rgb(181, 17, 17);
     font-size: 25px;
-    margin-top: 190px;
+    margin-top: 50px;
     margin-left: 50px;
+}
+p{
+     margin-top: 20px;
+     font-size: 25px;
+     margin-left: 50px;
+}
+.a{
+    margin-top: 20px;
+     font-size: 25px;
+     margin-left: 50px;
 }
